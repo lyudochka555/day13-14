@@ -728,8 +728,6 @@ body {
     .photos-grid-3 { grid-template-columns: 1fr 1fr; gap: 12px; }
     .btn { padding: 11px 20px; }
 }
-
-
 .page-mars {
     background: #f6ecdd;
 }
