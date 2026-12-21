@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Наши туры — Свет далёких планет</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page page-tours">
+    <header class="hero-header">
+        <div class="top-nav">
+            <div class="brand-logo"><img src="images/logo.png" alt="Логотип СДП"></div>
+            <nav class="nav-links">
+                <a href="index.html">главная</a>
+                <a href="tours.html">список туров</a>
+                <a href="booking.html">оформление тура</a>
+                <a href="mars.html">горящий тур: Марс</a>
+            </nav>
+        </div>
+        <h1 class="page-title">Наши туры</h1>
+    </header>
+
+    <main class="content">
+        <h2 class="section-heading">Выберите свою планету</h2>
+
+        <div class="slider-outer">
+            <button class="slider-arrow" id="prevBtn">‹</button>
+            <div class="slider-wrap">
+                <div class="slider-track" id="sliderTrack">
+                    <div class="tour-card">
+                        <div class="tour-card__img tour-card__img--venus"></div>
+                        <div class="tour-card__title">Венера: Облака</div>
+                        <div class="tour-card__desc">Полёт над кислотными облаками и наблюдение за вулканами.</div>
+                        <div class="tour-card__meta">Длительность: 9 дней</div>
+                        <div class="tour-card__price">1 450 000 ₽</div>
+                        <div class="tour-card__buttons">
+                            <a href="#" class="btn btn--teal btn--sm">Подробнее</a>
+                            <a href="booking.html" class="btn btn--teal btn--sm">Забронировать</a>
+                        </div>
+                    </div>
+                    <div class="tour-card active">
+                        <div class="tour-card__img tour-card__img--mars"></div>
+                        <div class="tour-card__title">Марс: «Красные каньоны»</div>
+                        <div class="tour-card__desc">Экспедиция в долину Маринер, покорение пыльного вулкана Олимп и тонкие арктические ледники под сиянием Фобоса.</div>
+                        <div class="tour-card__meta">Длительность: 14 дней | Перелёт: 5</div>
+                        <div class="tour-card__price">2 850 000 ₽</div>
+                        <div class="tour-card__buttons">
+                            <a href="mars.html" class="btn btn--teal btn--sm">Подробнее</a>
+                            <a href="booking.html" class="btn btn--teal btn--sm">Забронировать</a>
+                        </div>
+                    </div>
+                    <div class="tour-card">
+                        <div class="tour-card__img tour-card__img--moon"></div>
+                        <div class="tour-card__title">Луна: Колыбель</div>
+                        <div class="tour-card__desc">Орбитальный полёт вокруг Луны и посадка в Море Дождей.</div>
+                        <div class="tour-card__meta">Длительность: 7 дней</div>
+                        <div class="tour-card__price">890 000 ₽</div>
+                        <div class="tour-card__buttons">
+                            <a href="#" class="btn btn--teal btn--sm">Подробнее</a>
+                            <a href="booking.html" class="btn btn--teal btn--sm">Забронировать</a>
+                        </div>
+                    </div>
+                    <div class="tour-card">
+                        <div class="tour-card__img tour-card__img--ks"></div>
+                        <div class="tour-card__title">Кольца Сатурна: «Орбитальный ретрит»</div>
+                        <div class="tour-card__desc">Неделя полной тишины и медитации на борту лайнера, дрейфующего вдоль ледяных глыб знаменитых колец.</div>
+                        <div class="tour-card__meta">Длительность: 10 дней</div>
+                        <div class="tour-card__price">800 000 ₽</div>
+                        <div class="tour-card__buttons">
+                            <a href="#" class="btn btn--teal btn--sm">Подробнее</a>
+                            <a href="booking.html" class="btn btn--teal btn--sm">Забронировать</a>
+                        </div>
+                    </div>
+                    <div class="tour-card">
+                        <div class="tour-card__img tour-card__img--tt"></div>
+                        <div class="tour-card__title">Титан: «Полёты в низкой гравитации»</div>
+                        <div class="tour-card__desc">Благодаря плотной атмосфере и слабой гравитации вы сможете летать на механических крыльях.</div>
+                        <div class="tour-card__meta">Длительность: 21 день</div>
+                        <div class="tour-card__price">2 100 000 ₽</div>
+                        <div class="tour-card__buttons">
+                            <a href="#" class="btn btn--teal btn--sm">Подробнее</a>
+                            <a href="booking.html" class="btn btn--teal btn--sm">Забронировать</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="slider-dots" id="sliderDots">
+                    <span data-index="0"></span>
+                    <span data-index="1" class="active"></span>
+                    <span data-index="2"></span>
+                </div>
+            </div>
+            <button class="slider-arrow" id="nextBtn">›</button>
+        </div>
+
+        <section class="photos-grid-3">
+            <div class="photo-card p1"></div>
+            <div class="photo-card p2"></div>
+            <div class="photo-card p3"></div>
+            <div class="photo-card p4"></div>
+            <div class="photo-card p5"></div>
+            <div class="photo-card p6"></div>
+        </section>
+    </main>
+
+    <footer class="page-footer">
+        <div class="footer-logo"><img src="images/logo.png" alt="Логотип СДП"></div>
+        <div>2026 Туристическая компания «Свет далёких планет».</div>
+        <div>Космодром «Восточный», Терминал 4, офис 108.</div>
+        <div class="footer-contacts">Телефон: 8 (800) 555-35-35 | Email: info@distant-planets.ru</div>
+    </footer>
+</div>
+
+<script>
+(function () {
+    const track = document.getElementById('sliderTrack');
+    const cards = Array.from(track.querySelectorAll('.tour-card'));
+    const dots = Array.from(document.querySelectorAll('#sliderDots span'));
+    const prev = document.getElementById('prevBtn');
+    const next = document.getElementById('nextBtn');
+    let current = 1;
+
+    function go(dir) {
+        current = (current + dir + cards.length) % cards.length;
+        cards.forEach((c, i) => c.classList.toggle('active', i === current));
+        dots.forEach((d, i) => d.classList.toggle('active', i === current));
+        const perView = window.innerWidth <= 760 ? 1 : (window.innerWidth <= 1100 ? 2 : 3);
+        const gap = window.innerWidth <= 1100 ? 20 : 44;
+        const cardW = cards[0].getBoundingClientRect().width + gap / perView;
+        const offset = Math.min(current, cards.length - perView);
+        track.style.transform = `translateX(${-offset * cardW}px)`;
+    }
+    prev.addEventListener('click', () => go(-1));
+    next.addEventListener('click', () => go(1));
+    dots.forEach(d => d.addEventListener('click', () => {
+        current = Number(d.dataset.index); go(0);
+    }));
+})();
+</script>
+</body>
+</html>

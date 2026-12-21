@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Марс: Красные каньоны и вершины Олимпа — Свет далёких планет</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page page-mars">
+    <header class="hero-header">
+        <div class="top-nav">
+            <div class="brand-logo"><img src="images/logo.png" alt="Логотип СДП"></div>
+            <nav class="nav-links">
+                <a href="index.html">главная</a>
+                <a href="tours.html">список туров</a>
+                <a href="booking.html">оформление тура</a>
+                <a href="mars.html">горящий тур: Марс</a>
+            </nav>
+        </div>
+        <h1 class="page-title">Марс: «Красные<br>каньоны и вершины<br>Олимпа»</h1>
+    </header>
+
+    <main class="content">
+
+        <section class="mars-hit">
+            <span class="mars-hit__badge">Хит сезона</span>
+            <div class="mars-hit__text">Осталось 4 места на ближайший рейс</div>
+        </section>
+        <section class="mars-facts">
+            <div class="fact-card">
+                <div class="fact-card__icon">✈</div>
+                <div class="fact-card__label">Вылет</div>
+                <div class="fact-card__value">15.10.2026</div>
+            </div>
+            <div class="fact-card">
+                <div class="fact-card__icon">⏱</div>
+                <div class="fact-card__label">Длительность</div>
+                <div class="fact-card__value">14 дней</div>
+            </div>
+            <div class="fact-card">
+                <div class="fact-card__icon">❤</div>
+                <div class="fact-card__label">Здоровье</div>
+                <div class="fact-card__value">Без ограничений ССЗ</div>
+            </div>
+            <div class="fact-card">
+                <div class="fact-card__icon">₽</div>
+                <div class="fact-card__label">Стоимость</div>
+                <div class="fact-card__value">2 850 000 ₽</div>
+            </div>
+        </section>
+
+        <section class="mars-gallery">
+            <button class="mars-gallery__arrow mars-gallery__arrow--prev" id="mgPrev">‹</button>
+            <button class="mars-gallery__arrow mars-gallery__arrow--next" id="mgNext">›</button>
+            <div class="mars-gallery__counter" id="mgCounter">1 / 6</div>
+            <div class="mars-gallery__track" id="mgTrack">
+                <div class="mars-gallery__slide m1 active"></div>
+                <div class="mars-gallery__slide m2"></div>
+                <div class="mars-gallery__slide m3"></div>
+                <div class="mars-gallery__slide m4"></div>
+                <div class="mars-gallery__slide m5"></div>
+                <div class="mars-gallery__slide m6"></div>
+            </div>
+        </section>
+
+        <h2 class="section-heading">Программа тура по дням</h2>
+        <section class="tour-timeline">
+            <div class="timeline-item">
+                <div class="timeline-item__days">Дни 1–2</div>
+                <div class="timeline-item__text">Старт и перелёт. Торжественный запуск, выход на орбиту и привыкание к искусственной гравитации (0.38g — как на Марсе). Приветственный ужин с капитаном.</div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-item__days">Дни 3–5</div>
+                <div class="timeline-item__text">Прибытие и база «Арес-1». Посадка на плато Фарсида. Заселение в герметичные жилые модули с видом на марсианскую пустыню. Первая пешая прогулка в скафандрах.</div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-item__days">День 6</div>
+                <div class="timeline-item__text">Долина Маринер. Сафари на герметичных марсоходах вдоль самого большого каньона в Солнечной системе. Ночёвка в мобильном кемпинге под звёздным небом.</div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-item__days">Дни 7–9</div>
+                <div class="timeline-item__text">Покорение Олимпа. Подъём на фуникулёре и пеший трекинг к кратеру высочайшей горы Солнечной системы (21,9 км). Фотосессия на фоне голубого марсианского заката.</div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-item__days">Дни 12–14</div>
+                <div class="timeline-item__text">Возвращение на Землю. Старт с поверхности Марса, перелёт домой, вручение сертификатов межпланетного путешественника.</div>
+            </div>
+        </section>
+
+        <section class="mars-price-card">
+            <div class="mars-price-card__info">
+                <div class="mars-price-card__label">Стоимость тура</div>
+                <div class="mars-price-card__value">2 850 000 ₽ / чел.</div>
+            </div>
+            <a href="booking.html" class="btn btn--teal">Забронировать</a>
+        </section>
+    </main>
+
+    <footer class="page-footer">
+        <div class="footer-logo"><img src="images/logo.png" alt="Логотип СДП"></div>
+        <div>2026 Туристическая компания «Свет далёких планет».</div>
+        <div>Космодром «Восточный», Терминал 4, офис 108.</div>
+        <div class="footer-contacts">Телефон: 8 (800) 555-35-35 | Email: info@distant-planets.ru</div>
+    </footer>
+</div>
+
+<script>
+(function () {
+    const track = document.getElementById('mgTrack');
+    const slides = Array.from(track.querySelectorAll('.mars-gallery__slide'));
+    const counter = document.getElementById('mgCounter');
+    const prev = document.getElementById('mgPrev');
+    const next = document.getElementById('mgNext');
+    let current = 0;
+
+    function go(dir) {
+        current = (current + dir + slides.length) % slides.length;
+        slides.forEach((s, i) => s.classList.toggle('active', i === current));
+        counter.textContent = (current + 1) + ' / ' + slides.length;
+        const perView = window.innerWidth <= 760 ? 1 : (window.innerWidth <= 1100 ? 2 : 3);
+        const gap = window.innerWidth <= 1100 ? 20 : 40;
+        const slideW = slides[0].getBoundingClientRect().width + gap / perView;
+        const offset = Math.min(current, slides.length - perView);
+        track.style.transform = `translateX(${-offset * slideW}px)`;
+    }
+    prev.addEventListener('click', () => go(-1));
+    next.addEventListener('click', () => go(1));
+})();
+</script>
+</body>
+</html>

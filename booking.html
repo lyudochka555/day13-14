@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Бронирование и оплата — Свет далёких планет</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page page-booking">
+    <header class="hero-header">
+        <div class="top-nav">
+            <div class="brand-logo"><img src="images/logo.png" alt="Логотип СДП"></div>
+            <nav class="nav-links">
+                <a href="index.html">главная</a>
+                <a href="tours.html">список туров</a>
+                <a href="booking.html">оформление тура</a>
+                <a href="mars.html">горящий тур: Марс</a>
+            </nav>
+        </div>
+        <h1 class="page-title">Бронирование и<br>оплата космического тура</h1>
+    </header>
+
+    <main class="content">
+        <h2 class="section-heading">Выберите тур</h2>
+
+        <form class="booking-card" onsubmit="event.preventDefault();">
+            <div class="booking-field">
+                <label for="tourSelect">Выбранный тур</label>
+                <div class="booking-select-wrap">
+                    <select id="tourSelect" class="booking-select">
+                        <option>Марс: «Красные каньоны»</option>
+                        <option>Венера: Облака</option>
+                        <option>Луна: Колыбель</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="booking-field">
+                <label for="dateSelect">Дата вылета</label>
+                <div class="booking-select-wrap">
+                    <select id="dateSelect" class="booking-select">
+                        <option>15.10.2026</option>
+                        <option>12.11.2026</option>
+                        <option>20.03.2027</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="booking-field">
+                <label>Количество туристов</label>
+                <div class="booking-counter">
+                    <button type="button" class="counter-square" id="minusBtn">−</button>
+                    <span class="counter-value" id="counterVal">0</span>
+                    <button type="button" class="counter-square" id="plusBtn">+</button>
+                </div>
+            </div>
+
+            <div class="booking-field">
+                <label for="tourInput">Выбранный тур</label>
+                <input type="text" id="tourInput" class="booking-input" value="Марс: «Красные каньоны»">
+            </div>
+
+            <div class="booking-field booking-field--full">
+                <label>Способ оплаты</label>
+                <div class="payment-list">
+                    <label class="payment-item">
+                        <input type="radio" name="pay" value="card" checked>
+                        <span>Банковская карта онлайн (МИР, Visa, Mastercard)</span>
+                    </label>
+                    <label class="payment-item">
+                        <input type="radio" name="pay" value="sbp">
+                        <span>СБП (Система быстрых платежей)</span>
+                    </label>
+                    <label class="payment-item">
+                        <input type="radio" name="pay" value="installment">
+                        <span>Рассрочка 0% на 12 месяцев</span>
+                    </label>
+                </div>
+            </div>
+
+            <button type="submit" class="booking-submit">Оплатить</button>
+        </form>
+    </main>
+
+    <footer class="page-footer">
+        <div class="footer-logo"><img src="images/logo.png" alt="Логотип СДП"></div>
+        <div>2026 Туристическая компания «Свет далёких планет».</div>
+        <div>Космодром «Восточный», Терминал 4, офис 108.</div>
+        <div class="footer-contacts">Телефон: 8 (800) 555-35-35 | Email: info@distant-planets.ru</div>
+    </footer>
+</div>
+
+<script>
+(function () {
+    let count = 0;
+    const val = document.getElementById('counterVal');
+    document.getElementById('minusBtn').addEventListener('click', () => { if (count > 0) { count--; val.textContent = count; } });
+    document.getElementById('plusBtn').addEventListener('click', () => { if (count < 10) { count++; val.textContent = count; } });
+    const select = document.getElementById('tourSelect');
+    const input = document.getElementById('tourInput');
+    select.addEventListener('change', () => { input.value = select.options[select.selectedIndex].text; });
+})();
+</script>
+</body>
+</html>
