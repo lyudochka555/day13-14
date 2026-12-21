@@ -457,6 +457,7 @@ body {
     grid-template-columns: repeat(3, 1fr);
     gap: 16px;
     width: 90%;
+
     margin-left: 70px;
 }
 .photos-grid-3 .photo-card {
@@ -700,7 +701,7 @@ body {
 @media (max-width: 760px) {
     .hero-header { padding: 20px 22px 38px; min-height: 200px; }
     .top-nav { flex-direction: column; align-items: flex-start; }
-    .nav-links { justify-content: flex-start; gap: 12px; }
+    .nav-links { justify-content: flex-start; gap: 12px; margin-left: 200px; margin-top: -40px;}
     .planet { opacity: 0.45; }
     .planet-right-top { top: 150px; right: -10%; }
     .planet-left-mid { top: 46%; left: -12%; }
