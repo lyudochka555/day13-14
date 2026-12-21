@@ -116,7 +116,7 @@
 
     function go(dir) {
         current = (current + dir + slides.length) % slides.length;
-        slides.forEach((s, i) => s.classList.toggle('active', i === current));
+        slides.forEach((s, i) => s.classList.toggle('active', i == current));
         counter.textContent = (current + 1) + ' / ' + slides.length;
         const perView = window.innerWidth <= 760 ? 1 : (window.innerWidth <= 1100 ? 2 : 3);
         const gap = window.innerWidth <= 1100 ? 20 : 40;

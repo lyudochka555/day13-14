@@ -377,9 +377,7 @@ body {
     min-height: 460px;
     justify-content: flex-start;
 }
-.tour-card.active {
-    border-color: #2f7d6e;
-}
+
 .tour-card__img {
     width: clamp(96px, 7.6vw, 128px);
     height: clamp(96px, 7.6vw, 128px);
@@ -457,20 +455,21 @@ body {
 .photos-grid-3 {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: clamp(18px, 1.8vw, 30px);
-    width: 100%;
+    gap: 16px;
+    width: 90%;
+    margin-left: 70px;
 }
 .photos-grid-3 .photo-card {
-    height: clamp(190px, 20vw, 300px);
+    height: clamp(80px, 20vw, 300px);
     border-radius: 22px;
     background-size: cover; background-position: center;
 }
-.photos-grid-3 .p1 { background-image: url('images/cosmonaut_1.jpg'); }
-.photos-grid-3 .p2 { background-image: url('images/cosmonaut_2.jpg'); }
-.photos-grid-3 .p3 { background-image: url('images/cosmonaut_3.jpg'); }
-.photos-grid-3 .p4 { background-image: url('images/cosmonaut_4.jpg'); }
-.photos-grid-3 .p5 { background-image: url('images/tour_mars_orbit.jpg'); }
-.photos-grid-3 .p6 { background-image: url('images/tour_rocket_start.jpg'); }
+.photos-grid-3 .p1 { background-image: url('images/cos1.jpg'); }
+.photos-grid-3 .p2 { background-image: url('images/cos2.png'); }
+.photos-grid-3 .p3 { background-image: url('images/cos2.png'); }
+.photos-grid-3 .p4 { background-image: url('images/cos4.jpg'); }
+.photos-grid-3 .p5 { background-image: url('images/cos5.png'); }
+.photos-grid-3 .p6 { background-image: url('images/cos6.png'); }
 
 .page-booking { background: #f6ecdd; }
 .booking-card {
@@ -642,18 +641,6 @@ body {
     font-size: clamp(18px, 1.6vw, 24px);
     cursor: pointer;
 }
-.mars-gallery__arrow:hover { background: #2f7d6e; }
-.mars-gallery__arrow--prev { left: 10px; }
-.mars-gallery__arrow--next { right: 10px; }
-
-.mars-gallery__dots { display: flex; justify-content: center; gap: 10px; margin-top: 16px; }
-.mars-gallery__dots span {
-    width: 10px; height: 10px;
-    border-radius: 50%;
-    background: #a9bdb8;
-    cursor: pointer;
-}
-.mars-gallery__dots span.active { background: #2f7d6e; }
 
 .tour-program {
     background: #fbf5eb;
@@ -694,8 +681,9 @@ body {
 .footer-logo {
     width: 50px;
     height: 50px;
+    margin-top: -30px;
     margin-bottom: 22px;
-    margin-left: -22px;
+    margin-left: -55px;
 
 }
 .footer-logo img { width: 200%; height: 200%; object-fit: contain; }
@@ -851,16 +839,13 @@ body {
     opacity: 0.78;
     transition: opacity 0.3s, border-color 0.3s;
 }
-.mars-gallery__slide.active {
-    opacity: 1;
-    border-color: #f0b84b;
-}
-.mars-gallery__slide.m1 { background-image: url('images/tour_mars_orbit.jpg'); }
-.mars-gallery__slide.m2 { background-image: url('images/mars_circle.jpg'); }
-.mars-gallery__slide.m3 { background-image: url('images/tour_spacewalk.jpg'); }
-.mars-gallery__slide.m4 { background-image: url('images/tour_rocket_start.jpg'); }
-.mars-gallery__slide.m5 { background-image: url('images/cosmonaut_3.jpg'); }
-.mars-gallery__slide.m6 { background-image: url('images/tour_earth_view.jpg'); }
+
+.mars-gallery__slide.m1 { background-image: url('images/mar1.png'); }
+.mars-gallery__slide.m2 { background-image: url('images/mar2.png'); }
+.mars-gallery__slide.m3 { background-image: url('images/mar3.png'); }
+.mars-gallery__slide.m4 { background-image: url('images/mar4.png'); }
+.mars-gallery__slide.m5 { background-image: url('images/mar5.png'); }
+.mars-gallery__slide.m6 { background-image: url('images/mar6.png'); }
 
 .mars-gallery__arrow {
     position: absolute;
@@ -876,7 +861,6 @@ body {
     font-size: clamp(18px, 1.6vw, 24px);
     cursor: pointer;
 }
-.mars-gallery__arrow:hover { background: #2f7d6e; }
 .mars-gallery__arrow--prev { left: 10px; }
 .mars-gallery__arrow--next { right: 10px; }
 
@@ -885,18 +869,9 @@ body {
     width: 100%;
     display: flex;
     flex-direction: column;
-    gap: clamp(16px, 1.6vw, 24px);
-    padding-left: clamp(28px, 2.6vw, 44px);
+    gap: clamp(10px, 1.2vw, 16px);
 }
-.tour-timeline::before {
-    content: '';
-    position: absolute;
-    left: clamp(10px, 1vw, 16px);
-    top: 8px; bottom: 8px;
-    width: 3px;
-    background: #d8c7ae;
-    border-radius: 2px;
-}
+
 .timeline-item {
     position: relative;
     background: #fbf5eb;
@@ -904,20 +879,7 @@ body {
     border-radius: 18px;
     padding: clamp(18px, 1.8vw, 28px) clamp(22px, 2vw, 34px);
 }
-.timeline-item::before {
-    content: '★';
-    position: absolute;
-    left: calc(-1 * clamp(28px, 2.6vw, 44px) + 2px);
-    top: 20px;
-    width: clamp(22px, 1.8vw, 30px);
-    height: clamp(22px, 1.8vw, 30px);
-    border-radius: 50%;
-    background: #2f7d6e;
-    color: #f0b84b;
-    display: flex; align-items: center; justify-content: center;
-    font-size: 12px;
-    z-index: 2;
-}
+
 .timeline-item__days {
     font-family: 'Unbounded', sans-serif;
     font-size: clamp(14px, 1.1vw, 17px);
